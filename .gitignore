@@ -1,0 +1,23 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore model checkpoints and logs
+lightning_logs/
+*.ckpt
+
+# Ignore model weights
+Best Model/
+
+# Ignore prediction outputs
+Pred/
+
+# Ignore data files
+Data/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
